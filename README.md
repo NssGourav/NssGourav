@@ -1,58 +1,140 @@
-# About ME
-<div align="center" style="background: linear-gradient(135deg, #0f0c29, #302b63, #24243e); padding: 20px; border-radius: 15px; box-shadow: 0 10px 20px rgba(0,0,0,0.2);">
-  <h2 style="text-align: center; background: linear-gradient(90deg, #00d4ff, #6a11cb); -webkit-background-clip: text; -webkit-text-fill-color: transparent; font-size: 2.5rem; margin-bottom: 20px;">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=32&pause=1000&color=00C4FF&width=550&lines=Namaste%F0%9F%99%8F%2C+I'm+gourav+nss;Full-Stack+Developer;Open+Source+Contributor;Competitive+Programmer" alt="Typing SVG" />
-  </h2>
-  
-  <div style="display: flex; justify-content: center; gap: 20px; flex-wrap: wrap;">
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:020617,50:0f766e,100:7c3aed&text=NssGourav&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Agentic%20AI%20%E2%80%A2%20Voice%20Agents%20%E2%80%A2%20Real-Time%20AI&descAlignY=60&descSize=18" />
+
+## Profile Views
+
+<div align="center">
+
+<img
+  src="https://komarev.com/ghpvc/?username=NssGourav&label=PROFILE%20VIEWS&color=0ea5e9&style=for-the-badge"
+  alt="Profile views"
+/>
+
+</div>
+
+### I build AI systems that think, speak, and act.
+
+<p>
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=900&color=38BDF8&lines=Agentic+AI+Builder;Voice+Agents+Engineer;Real-time+AI+Systems+Developer;Shipping+useful+AI+products" alt="Typing SVG" />
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/Agentic%20AI-0F172A?style=for-the-badge&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/Voice%20Agents-0F172A?style=for-the-badge&logo=twilio&logoColor=white" />
+  <img src="https://img.shields.io/badge/Real--time%20AI-0F172A?style=for-the-badge&logo=websocket&logoColor=white" />
+  <img src="https://img.shields.io/badge/LLM%20Systems-0F172A?style=for-the-badge&logo=langchain&logoColor=white" />
+</p>
+
+</div>
+
+---
+
+## About Me
+
+I’m focused on building AI products that feel fast, human, and useful.
+
+My work sits at the intersection of:
+- Agentic AI
+- Voice agents
+- Tool using LLM workflows
+- Real time conversation systems
+- Product-first AI experiences
+
+I like turning ideas into systems that can:
+- understand intent
+- reason over context
+- call tools
+- speak naturally
+- and actually get things done
+
+---
+
+## What I Build
+
+- Voice agents with low-latency turn taking
+- Agentic workflows that can plan and execute
+- AI copilots for support, sales, ops, and automation
+- Real-time multimodal experiences
+- Production-ready AI prototypes with clean UX
+- Systems that feel smart, fast, and reliable
+
+---
+
+## Current Focus
+
+- Agent orchestration
+- Tool calling and workflow automation
+- Voice UX and conversation design
+- Streaming STT and TTS pipelines
+- Memory and context management
+- Retrieval-augmented generation
+- Guardrails, evals, and reliability
+- Shipping polished AI products
+
+---
+
+## Tech Stack
+
+<p>
+  <img src="https://img.shields.io/badge/Python-0F172A?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/TypeScript-0F172A?style=for-the-badge&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-0F172A?style=for-the-badge&logo=javascript&logoColor=white" />
+  <img src="https://img.shields.io/badge/React-0F172A?style=for-the-badge&logo=react&logoColor=white" />
+  <img src="https://img.shields.io/badge/Node.js-0F172A?style=for-the-badge&logo=node.js&logoColor=white" />
+  <img src="https://img.shields.io/badge/FastAPI-0F172A?style=for-the-badge&logo=fastapi&logoColor=white" />
+  <img src="https://img.shields.io/badge/OpenAI%20API-0F172A?style=for-the-badge&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/LangGraph-0F172A?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/WebSockets-0F172A?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Docker-0F172A?style=for-the-badge&logo=docker&logoColor=white" />
+</p>
+
+---
+
+## What I Care About
+
+- Low latency
+- Clear intent handling
+- Clean tool design
+- Great conversation flow
+- Reliable fallbacks
+- Strong product feel
+- AI that is useful, not noisy
+
+---
+
+## Connect With Me
+
+<p>
+  <a href="https://github.com/NssGourav">
+    <img src="https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://www.codechef.com/users/YOUR-CODECHEF">
+    <img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white" />
+  </a>
+  <a href="https://codeforces.com/profile/YOUR-CODEFORCES">
+    <img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" />
+  </a>
+</p>
+
+---
+
+## GitHub Activity
+
+<div align="center">
     <img src="https://github-readme-streak-stats.herokuapp.com?user=NssGourav&theme=react&hide_border=true&background=0D1117&ring=12c2e9&fire=f64f59&currStreakNum=c471ed" width="48%"/>
     <img src="https://github-readme-stats.vercel.app/api?username=NssGourav&show_icons=true&theme=react&hide_border=true&bg_color=0D1117&title_color=12c2e9&text_color=FFFFFF&icon_color=f64f59&include_all_commits=true" width="48%"/>
-  </div>
 </div>
 
-<h2 align="center" style="background: linear-gradient(90deg, #12c2e9, #c471ed, #f64f59); -webkit-background-clip: text; -webkit-text-fill-color: transparent; font-weight: 800; margin: 40px 0 25px; font-size: 2rem; text-transform: uppercase; letter-spacing: 2px; text-shadow: 0 2px 10px rgba(0,0,0,0.2);">🚀 Tech Stack</h2>
+---
 
-<div align="center" style="display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; max-width: 1000px; margin: 0 auto;">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white&labelColor=121212"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white&labelColor=121212"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black&labelColor=121212"/>
-  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white&labelColor=121212"/>
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB&labelColor=121212"/>
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white&labelColor=121212"/>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white&labelColor=121212"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white&labelColor=121212"/>
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white&labelColor=121212"/>
-  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white&labelColor=121212"/>
-  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white&labelColor=121212"/>
-</div>
+<div align="center">
 
-<h2 align="center" style="background: linear-gradient(90deg, #12c2e9, #c471ed, #f64f59); -webkit-background-clip: text; -webkit-text-fill-color: transparent; font-weight: 800; margin: 40px 0 25px; font-size: 2rem; text-transform: uppercase; letter-spacing: 2px; text-shadow: 0 2px 10px rgba(0,0,0,0.2);">🌍 Connect With Me</h2>
+### Build systems that think, speak, and act.
 
-<div align="center" style="display: flex; flex-wrap: wrap; gap: 18px; justify-content: center;">
-  <a href="https://www.linkedin.com/in/gourav-nanduri-759b07311/" style="text-decoration: none;">
-    <img src="https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=121212"/>
-  </a>
-  <a href="mailto:gourav341111@gmail.com" style="text-decoration: none;">
-    <img src="https://img.shields.io/badge/-Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white&labelColor=121212"/>
-  </a>
-  <a href="https://codeforces.com/profile/EyeCatcher" style="text-decoration: none;">
-    <img src="https://img.shields.io/badge/-Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white&labelColor=121212"/>
-  </a>
-  <a href="https://www.codechef.com/users/eyecatcher" style="text-decoration: none;">
-    <img src="https://img.shields.io/badge/-CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white&labelColor=121212"/>
-  </a>
-</div>
-
-<h2 align="center" style="background: linear-gradient(90deg, #12c2e9, #c471ed, #f64f59); -webkit-background-clip: text; -webkit-text-fill-color: transparent; font-weight: 800; margin: 40px 0 25px; font-size: 2rem; text-transform: uppercase; letter-spacing: 2px; text-shadow: 0 2px 10px rgba(0,0,0,0.2);">📈 Coding Activity</h2>
-
-<div align="center" style="background: #121212; padding: 25px; border-radius: 20px; box-shadow: 0 10px 20px rgba(0,0,0,0.3);">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=NssGourav&theme=react-dark&bg_color=121212&hide_border=true&area=true&custom_title=My%20Contribution%20Graph&color=12c2e9&line=c471ed&point=f64f59" width="95%"/>
-  
-  <div style="display: flex; justify-content: center; gap: 20px; margin-top: 35px; flex-wrap: wrap;">
-    <img src="https://github-profile-trophy.vercel.app/?username=NssGourav&theme=onedark&no-frame=true&margin-w=20&row=1&column=4&title=Stars,Commit,PR,Repo" alt="GitHub Trophies"/>
-  </div>
-</div>
-
-<div align="center" style="margin-top: 50px;">
-  <img src="https://komarev.com/ghpvc/?username=NssGourav&label=PROFILE+VISITORS&color=12c2e9&style=for-the-badge&labelColor=121212&logo=github&logoColor=white&border_color=c471ed" alt="Profile Views" />
+ **"The future isn't AI replacing developers.**
+ **It's developers building AI that replaces repetitive work."**
 </div>

@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="830" height="190" viewBox="0 0 830 190" role="img" aria-labelledby="title desc">
+  <title id="title">Smart Parking journey</title>
+  <desc id="desc">An illustrated car passes a QR entry gate, parks, and moves to pickup. The scene represents the Smart Parking app demo.</desc>
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .eyebrow { font-size: 11px; font-weight: 700; letter-spacing: 1.7px; }
+    .heading { font-size: 25px; font-weight: 700; letter-spacing: -.8px; }
+    .label { font-size: 10px; font-weight: 700; letter-spacing: 1px; }
+    .car { animation: journey 9s ease-in-out infinite; }
+    .beam { animation: scan 9s ease-in-out infinite; }
+    .barrier { transform-box: fill-box; transform-origin: right center; animation: gate 9s ease-in-out infinite; }
+    .progress { stroke-dasharray: 9 12; animation: flow 2.5s linear infinite; }
+    .pickup { animation: glow 9s ease-in-out infinite; }
+    @keyframes journey {
+      0%, 5% { transform: translateX(0); opacity: 1; }
+      25%, 34% { transform: translateX(175px); opacity: 1; }
+      57%, 68% { transform: translateX(390px); opacity: 1; }
+      89%, 95% { transform: translateX(600px); opacity: 1; }
+      99% { transform: translateX(600px); opacity: 0; }
+      100% { transform: translateX(0); opacity: 0; }
+    }
+    @keyframes scan { 0%, 18%, 38%, 100% { opacity: 0; } 24%, 33% { opacity: .8; } }
+    @keyframes gate { 0%, 24%, 42%, 100% { transform: rotate(0deg); } 29%, 37% { transform: rotate(55deg); } }
+    @keyframes flow { to { stroke-dashoffset: -21; } }
+    @keyframes glow { 0%, 75%, 100% { opacity: .25; } 86%, 94% { opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) { .car, .beam, .barrier, .progress, .pickup { animation: none; } .car { transform: translateX(390px); } .pickup { opacity: 1; } }
+  </style>
+
+  <rect width="830" height="190" rx="16" fill="#10120e"/>
+  <rect x="1" y="1" width="828" height="188" rx="15" fill="none" stroke="#3b4435" stroke-width="2"/>
+  <rect x="18" y="18" width="794" height="154" rx="9" fill="#171b15" stroke="#35402e"/>
+  <path d="M18 78H812" stroke="#35402e"/>
+  <text x="40" y="39" class="mono eyebrow" fill="#c5f56b">FEATURED BUILD / 002</text>
+  <text x="40" y="67" class="mono heading" fill="#f1f3e7">Smart Parking</text>
+  <text x="789" y="59" class="mono label" fill="#b6a9ee" text-anchor="end">SCAN  →  PARK  →  RETRIEVE</text>
+
+  <path d="M75 137H752" stroke="#333c31" stroke-width="28" stroke-linecap="round"/>
+  <path class="progress" d="M75 137H752" stroke="#646f5e" stroke-width="2"/>
+
+  <g class="mono label" text-anchor="middle">
+    <text x="245" y="163" fill="#c5f56b">QR ENTRY</text>
+    <text x="463" y="163" fill="#b6a9ee">PARKED</text>
+    <text x="674" y="163" fill="#c5f56b">PICKUP</text>
+  </g>
+
+  <g shape-rendering="crispEdges">
+    <rect x="236" y="94" width="5" height="30" fill="#c5f56b"/>
+    <rect x="241" y="94" width="31" height="5" fill="#c5f56b"/>
+    <rect x="243" y="103" width="25" height="21" rx="2" fill="#252b21" stroke="#6d8450"/>
+    <path d="M247 107h6v6h-6zm12 0h5v5h-5zm-12 10h5v4h-5zm10-1h7v5h-7z" fill="#c5f56b"/>
+    <rect class="barrier" x="272" y="99" width="45" height="5" fill="#b6a9ee"/>
+    <path class="beam" d="M243 101L222 132H279L268 101Z" fill="#c5f56b" opacity="0"/>
+
+    <rect x="442" y="86" width="43" height="26" rx="2" fill="#252b21" stroke="#8b78e0"/>
+    <text x="463" y="106" class="mono" fill="#b6a9ee" font-size="18" font-weight="700" text-anchor="middle">P</text>
+    <path class="pickup" d="M667 98h13v13h-13zM670 101h7v7h-7z" fill="#c5f56b" fill-rule="evenodd"/>
+  </g>
+
+  <g class="car" shape-rendering="crispEdges">
+    <path d="M59 127h9l7-11h30l9 11h8v15H59z" fill="#b6a9ee"/>
+    <path d="M78 119h24l5 8H73z" fill="#293849"/>
+    <rect x="62" y="130" width="8" height="4" fill="#ded6ff"/>
+    <rect x="113" y="130" width="5" height="4" fill="#c5f56b"/>
+    <rect x="72" y="139" width="12" height="7" fill="#10120e"/>
+    <rect x="98" y="139" width="12" height="7" fill="#10120e"/>
+  </g>
+</svg>

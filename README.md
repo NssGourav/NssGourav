@@ -6,6 +6,12 @@ I'm **Gourav N S S**, a software engineer and AI/ML student at NST ADYPU(Pune). 
 
 ### Selected work
 
+<a href="https://github.com/NssGourav/MAD_PROJECT">
+  <img src="https://raw.githubusercontent.com/NssGourav/NssGourav/main/assets/shuttle-scene.svg" width="830" alt="Illustrated shuttle route: a pixel bus travels between campus, library, and hostel stops." />
+</a>
+
+- **[Smart Shuttle Tracker](https://github.com/NssGourav/MAD_PROJECT)** — a React Native campus shuttle prototype with driver GPS sharing, a student tracking view, and an Express/MongoDB API.
+
 - **[Gourav's Buddy](https://github.com/NssGourav/gourav-buddy)** — an offline macOS menu bar companion built with Swift and an animated Three.js character.
 - **[Coffee & Quiet](https://github.com/NssGourav/coffee-and-quiet)** — a resort booking app with guest flows, staff rate management, and an AI assisted enquiry inbox. [Try the demo](https://coffee-and-quiet.vercel.app).
 - **[Property Valuation Advisor](https://github.com/NssGourav/property-valuation-agentic-advisor)** — a house price model paired with retrieved context, comparable sales, and PDF reports.

@@ -2,7 +2,7 @@
   <img src="https://raw.githubusercontent.com/NssGourav/NssGourav/main/assets/profile-scene.svg" width="830" alt="Gourav's animated pixel buddy beside a terminal: Hi, I'm Gourav. I build software people can use. Mobile apps, APIs, applied AI." />
 </p>
 
-I'm **Gourav N S S**, a software engineer and AI/ML student in Hyderabad. At Lear Labs, I work across mobile apps, APIs, and AI products. I like taking an idea through the less glamorous parts of engineering until someone can actually use it.
+I'm **Gourav N S S**, a software engineer and AI/ML student at NST ADYPU(Pune). At Lear Labs, I work across mobile apps, APIs, and AI products. I like taking an idea through the less glamorous parts of engineering until someone can actually use it.
 
 ### Selected work
 

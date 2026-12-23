@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="830" height="260" viewBox="0 0 830 260" role="img" aria-labelledby="title desc">
+  <title id="title">Gourav's little build buddy</title>
+  <desc id="desc">A pixel buddy in headphones sits beside a terminal that introduces Gourav and his work in mobile apps, APIs, and applied AI.</desc>
+  <style>
+    .label { font: 600 12px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; letter-spacing: 1.3px; }
+    .small { font: 500 14px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .body { font: 500 19px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .headline { font: 700 33px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; letter-spacing: -1.5px; }
+    .buddy { animation: bob 3.2s ease-in-out infinite; transform-origin: 138px 168px; }
+    .cursor { animation: blink 1.1s steps(1) infinite; }
+    .signal { animation: glow 2s ease-in-out infinite; }
+    @keyframes bob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-5px); } }
+    @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+    @keyframes glow { 0%, 100% { opacity: .45; } 50% { opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) { .buddy, .cursor, .signal { animation: none; } }
+  </style>
+
+  <rect width="830" height="260" rx="16" fill="#10120e"/>
+  <rect x="1" y="1" width="828" height="258" rx="15" fill="none" stroke="#3b4435" stroke-width="2"/>
+  <rect x="18" y="18" width="794" height="224" rx="9" fill="#171b15" stroke="#35402e"/>
+  <path d="M18 50H812" stroke="#35402e"/>
+  <circle cx="38" cy="34" r="5" fill="#f17c72"/>
+  <circle cx="56" cy="34" r="5" fill="#e9c46a"/>
+  <circle cx="74" cy="34" r="5" fill="#c5f56b"/>
+  <text x="100" y="39" class="label" fill="#a1aa98">~/gourav / profile</text>
+  <circle class="signal" cx="778" cy="34" r="5" fill="#c5f56b"/>
+
+  <rect x="38" y="67" width="207" height="158" rx="8" fill="#20281d" stroke="#415139"/>
+  <path d="M49 203H233" stroke="#415139"/>
+  <text x="56" y="217" class="label" fill="#c5f56b">BUDDY / 001</text>
+
+  <!-- Original pixel buddy, drawn from rectangles so the shape stays sharp at every size. -->
+  <g class="buddy" shape-rendering="crispEdges">
+    <rect x="102" y="172" width="74" height="13" fill="#2e3c2a"/>
+    <rect x="106" y="147" width="64" height="27" fill="#729a4b"/>
+    <rect x="114" y="155" width="48" height="27" fill="#95c461"/>
+    <rect x="130" y="161" width="16" height="17" fill="#c5f56b"/>
+    <rect x="110" y="174" width="20" height="11" fill="#283827"/>
+    <rect x="148" y="174" width="20" height="11" fill="#283827"/>
+    <rect x="106" y="97" width="66" height="58" fill="#303b2c"/>
+    <rect x="114" y="91" width="50" height="11" fill="#303b2c"/>
+    <rect x="114" y="104" width="50" height="44" fill="#e1e5c6"/>
+    <rect x="120" y="104" width="38" height="8" fill="#a9b887"/>
+    <rect x="99" y="111" width="12" height="31" fill="#c5f56b"/>
+    <rect x="169" y="111" width="12" height="31" fill="#c5f56b"/>
+    <rect x="104" y="99" width="10" height="15" fill="#4e6240"/>
+    <rect x="166" y="99" width="10" height="15" fill="#4e6240"/>
+    <rect x="123" y="122" width="8" height="9" fill="#263225"/>
+    <rect x="149" y="122" width="8" height="9" fill="#263225"/>
+    <rect x="134" y="136" width="12" height="4" fill="#729a4b"/>
+    <rect x="95" y="154" width="14" height="18" fill="#729a4b"/>
+    <rect x="170" y="154" width="14" height="18" fill="#729a4b"/>
+    <rect x="92" y="166" width="16" height="9" fill="#e1e5c6"/>
+    <rect x="172" y="166" width="16" height="9" fill="#e1e5c6"/>
+  </g>
+  <path d="M255 68V225" stroke="#35402e"/>
+
+  <text x="282" y="91" class="label" fill="#c5f56b">$ whoami</text>
+  <text x="282" y="135" class="headline" fill="#f1f3e7">Hi, I'm Gourav<tspan class="cursor" fill="#c5f56b">_</tspan></text>
+  <text x="282" y="169" class="body" fill="#cbd4c2">I build software people can use.</text>
+  <text x="282" y="200" class="small" fill="#a7b59c">mobile apps  /  APIs  /  applied AI</text>
+  <path d="M282 215H789" stroke="#35402e"/>
+  <text x="282" y="233" class="label" fill="#c5f56b">BUILD. BREAK. FIGURE IT OUT.</text>
+</svg>

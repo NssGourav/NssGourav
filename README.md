@@ -6,11 +6,11 @@ I'm **Gourav N S S**, a software engineer and AI/ML student at NST ADYPU(Pune). 
 
 ### Selected work
 
-<a href="https://github.com/NssGourav/MAD_PROJECT">
-  <img src="https://raw.githubusercontent.com/NssGourav/NssGourav/main/assets/shuttle-scene.svg" width="830" alt="Illustrated shuttle route: a pixel bus travels between campus, library, and hostel stops." />
+<a href="https://github.com/NssGourav/parking-app">
+  <img src="https://raw.githubusercontent.com/NssGourav/NssGourav/main/assets/parking-scene.svg" width="830" alt="Smart Parking illustration: a car travels from QR entry to parking and pickup." />
 </a>
 
-- **[Smart Shuttle Tracker](https://github.com/NssGourav/MAD_PROJECT)** — a React Native campus shuttle prototype with driver GPS sharing, a student tracking view, and an Express/MongoDB API.
+- **[Smart Parking](https://github.com/NssGourav/parking-app)** — an Expo and Supabase app for QR check-in, parking tickets, valet assignments, and vehicle retrieval across four roles. [Watch the demo](https://github.com/user-attachments/assets/c2330930-b9d4-4601-832c-f8a2b6a8709a).
 
 - **[Gourav's Buddy](https://github.com/NssGourav/gourav-buddy)** — an offline macOS menu bar companion built with Swift and an animated Three.js character.
 - **[Coffee & Quiet](https://github.com/NssGourav/coffee-and-quiet)** — a resort booking app with guest flows, staff rate management, and an AI assisted enquiry inbox. [Try the demo](https://coffee-and-quiet.vercel.app).
